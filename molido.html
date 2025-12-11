@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café de Especialidad - Café Molido</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/productos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1><a href="index.html">Café de Especialidad</a></h1>
+        <nav>
+            <a href="login.html">Login</a> 
+            <a href="registro.html">Registro</a> 
+            <a href="cafeteras.html">Cafeteras</a> 
+            <a href="granos.html">Granos</a> 
+            <a href="capsulas.html">capsulas</a>
+            <a href="molido.html">Café Molido</a> 
+             <a href="carrito.html" >carrito</a>
+        </nav>
+    </header>
+    
+    <main>
+        <h2>Café Molido</h2>
+        <div class="productos-container">
+            <div class="producto" data-id="molido1">
+                <img src="img/molido1.jpg" alt="Café Molido Premium">
+                <h3 class="nombre-producto">Molido Premium</h3>
+                <p class="precio">$15.000</p>
+                <p class="descripcion">Café molido fino 500g - Ideal para espresso</p>
+                <button class="btn-agregar-carrito">Agregar al carrito</button>
+            </div>
+            
+            <div class="producto" data-id="molido2">
+                <img src="img/molido2.jpg" alt="Café Molido Colombiano">
+                <h3 class="nombre-producto">Molido Colombiano</h3>
+                <p class="precio">$25.000</p>
+                <p class="descripcion">Café colombiano molido 500g - Notas de caramelo</p>
+                <button class="btn-agregar-carrito">Agregar al carrito</button>
+            </div>
+            
+            <div class="producto" data-id="molido3">
+                <img src="img/molido3.jpg" alt="Café Molido Arábico">
+                <h3 class="nombre-producto">Molido Arábico</h3>
+                <p class="precio">$22.000</p>
+                <p class="descripcion">Café arábica molido 500g - Para prensa francesa</p>
+                <button class="btn-agregar-carrito">Agregar al carrito</button>
+            </div>
+            
+            <div class="producto" data-id="molido4">
+                <img src="img/molido4.jpg" alt="Café Molido Oferta">
+                <h3 class="nombre-producto">Molido Especial</h3>
+                <p class="precio">$12.000</p>
+                <p class="descripcion">Mezcla especial molida 500g - Oferta limitada</p>
+                <button class="btn-agregar-carrito">Agregar al carrito</button>
+            </div>
+            
+            <div class="producto" data-id="molido5">
+                <img src="img/molido5.jpg" alt="Café Molido Italiano">
+                <h3 class="nombre-producto">Molido Italiano</h3>
+                <p class="precio">$20.000</p>
+                <p class="descripcion">Mezcla italiana molida 500g - Para moka</p>
+                <button class="btn-agregar-carrito">Agregar al carrito</button>
+            </div>
+            
+            <div class="producto" data-id="molido6">
+                <img src="img/molido6.jpg" alt="Café Molido Robusta">
+                <h3 class="nombre-producto">Molido Robusta</h3>
+                <p class="precio">$21.000</p>
+                <p class="descripcion">Café robusta molido 500g - Extra fuerte</p>
+                <button class="btn-agregar-carrito">Agregar al carrito</button>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <a href="./reseñas.html">Reseñas</a>
+                <h3>Contacto</h3>
+                <p>Email: info@cafeespecial.com</p>
+                <p>Tel: +54 9 11 1234-5678</p>
+            </div>
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <div class="social-links">
+                    <a href="#" class="social-icon">FB</a>
+                    <a href="#" class="social-icon">IG</a>
+                    <a href="#" class="social-icon">TW</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Café de Especialidad - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    
+    <a href="#" class="go-top">↑</a>
+    
+    <!-- Script del carrito -->
+    <script src="js/carrito.js"></script>
+    <script>
+        // Inicializar el carrito cuando el DOM esté listo
+        document.addEventListener('DOMContentLoaded', () => {
+            window.carrito = new Carrito();
+        });
+    </script>
+    <script src="js/main.js"></script>
+</body>
+</html>

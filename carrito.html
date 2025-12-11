@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras - Café de Especialidad</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/carrito.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1><a href="index.html">Café de Especialidad</a></h1>
+        <nav>
+            <a href="login.html">Login</a>
+            <a href="registro.html">Registro</a>
+            <a href="cafeteras.html">Cafeteras</a>
+            <a href="granos.html">Granos</a>
+            <a href="capsulas.html">Cápsulas</a>
+            <a href="molido.html">Café Molido</a>
+            <a href="carrito.html" class="carrito-icono">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="carrito-contador" id="contador-carrito">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <main class="contenedor-carrito">
+        <h2>Tu Carrito de Compras</h2>
+        
+        <div class="carrito-contenedor">
+            <section class="lista-productos" id="lista-carrito">
+                <!-- Los productos se cargarán aquí dinámicamente -->
+                <p class="carrito-vacio">Tu carrito está vacío</p>
+            </section>
+
+            <aside class="resumen-compra">
+                <h3>Resumen de la compra</h3>
+                <div class="total">
+                    <span>Total:</span>
+                    <span id="total-carrito">$0</span>
+                </div>
+                <button id="btn-pagar" class="btn-pagar">
+                    Proceder al pago
+                </button>
+                <button id="vaciar-carrito" class="btn-vaciar">
+                    <i class="fas fa-trash"></i> Vaciar carrito
+                </button>
+                <a href="index.html" class="seguir-comprando">
+                    <i class="fas fa-arrow-left"></i> Seguir comprando
+                </a>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Café de Especialidad - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="js/carrito.js"></script>
+</body>
+</html>

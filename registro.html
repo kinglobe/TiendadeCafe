@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Café de Especialidad</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html">Café de Especialidad</a></h1>
+        <nav>
+            <a href="login.html">Iniciar Sesión</a>
+            <a href="registro.html">Registro</a>
+            <a href="cafeteras.html">Cafeteras</a>
+            <a href="granos.html">Granos</a>
+            <a href="capsulas.html">Cápsulas</a>
+            <a href="molido.html">Café Molido</a>
+            <a href="carrito.html">Carrito</a>
+        </nav>
+    </header>
+
+    <main class="contenedor-formulario">
+        <h2>Crear una cuenta</h2>
+        <form id="formulario-registro">
+            <div class="campo">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+            </div>
+            <div class="campo">
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+            </div>
+            <div class="campo">
+                <label for="contraseña">Contraseña:</label>
+                <input type="password" id="contraseña" name="contraseña" placeholder="Crea una contraseña segura" required>
+            </div>
+            <div class="campo">
+                <label for="confirmar_contraseña">Confirmar Contraseña:</label>
+                <input type="password" id="confirmar_contraseña" name="confirmar_contraseña" placeholder="Confirma tu contraseña" required>
+            </div>
+            <button type="submit">Registrarse</button>
+            <p class="enlace-login">¿Ya tienes una cuenta? <a href="login.html">Inicia sesión aquí</a></p>
+        </form>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <a href="./reseñas.html">Reseñas</a>
+                <h3>Contacto</h3>
+                <p>Email: info@cafeespecial.com</p>
+                <p>Tel: +54 9 11 1234-5678</p>
+            </div>
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <div class="social-links">
+                    <a href="#" class="social-icon">FB</a>
+                    <a href="#" class="social-icon">IG</a>
+                    <a href="#" class="social-icon">TW</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Café de Especialidad - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <a href="#" class="go-top">↑</a>
+
+    <script src="js/autenticacion.js"></script>
+    <script src="js/carrito.js"></script>
+    <script>
+        // Manejar el envío del formulario de registro
+        document.getElementById('formulario-registro').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('nombre').value;
+            const email = document.getElementById('correo').value;
+            const password = document.getElementById('contraseña').value;
+            const confirmPassword = document.getElementById('confirmar_contraseña').value;
+            
+            // Validar que las contraseñas coincidan
+            if (password !== confirmPassword) {
+                alert('Las contraseñas no coinciden');
+                return;
+            }
+            
+            // Intentar registrar al usuario
+            if (registerUser(name, email, password)) {
+                // Guardar el usuario actual en localStorage
+                localStorage.setItem('currentUser', JSON.stringify({ name, email }));
+                // Redirigir al index
+                window.location.href = 'index.html';
+            } else {
+                alert('El correo ya está registrado');
+            }
+        });
+    </script>
+</body>
+
+</html>

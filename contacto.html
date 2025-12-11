@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<!-- 
+    Página de Contacto - Ecomer Café
+    Incluye un formulario de contacto y una tabla de mensajes recibidos
+    Autor: [Tu nombre]
+    Fecha: Noviembre 2023
+-->
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Ecomer Café</title>
+    <meta name="description" content="Contáctanos para consultas, sugerencias o cualquier información sobre nuestros productos de café.">
+    <!-- Importar el archivo de estilos -->
+    <!-- Enlace al archivo de estilos principal -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Estilos específicos para la página de contacto -->
+    <link rel="stylesheet" href="css/contacto.css">
+    <!-- Enlace a Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+   
+    <!-- Encabezado de la página -->
+     <header>
+        <h1><a href="index.html">Café de Especialidad</a></h1>
+        <nav>
+            <a href="login.html">Login</a> 
+            <a href="registro.html">Registro</a> 
+            <a href="cafeteras.html">Cafeteras</a> 
+            <a href="granos.html">Granos</a> 
+            <a href="capsulas.html">capsulas</a>
+            <a href="molido.html">Café Molido</a> 
+            <a href="contacto.html">Contacto</a>
+             <a href="carrito.html" >carrito</a>
+        </nav>
+    </header>
+  
+    <!-- Contenido principal de la página -->
+    <main class="contenedor seccion">
+        <!-- Sección del formulario de contacto -->
+        <section class="formulario-contacto">
+            <h2>Formulario de Contacto</h2>
+
+            <!-- Formulario usando Formspree -->
+            <!-- IMPORTANTE: cambiar "tu_codigo_aqui" por el endpoint real que te da Formspree -->
+            <form action="https://formspree.io/f/xpwjbred" method="POST">
+                
+                <!-- Campo para ingresar el nombre -->
+                <label for="nombre">Nombre:</label><br>
+                <input type="text" id="nombre" name="nombre" required><br><br>
+
+                <!-- Campo para ingresar el apellido -->
+                <label for="apellido">apellido:</label><br>
+                <input type="text" id="apellido" name="apellido" required><br><br>
+
+                <!-- Campo para ingresar el correo electrónico -->
+                <label for="email">Correo electrónico:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <!-- Campo para ingresar el mensaje -->
+                <label for="mensaje">Mensaje:</label><br>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea><br><br>
+
+                <!-- Botón para enviar el formulario -->
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <!-- Sección de la tabla con mensajes ficticios -->
+        <section>
+            <h2>Mensajes Recibidos</h2>
+
+            <!-- Inicio de la tabla -->
+            <!-- border, cellpadding y cellspacing son atributos de ejemplo (se recomienda CSS en proyectos reales) -->
+            <table border="1" cellpadding="5" cellspacing="0">
+
+                <!-- Encabezado de la tabla -->
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Correo</th>
+                        <th>Mensaje</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+
+                <!-- Cuerpo de la tabla -->
+                <tbody>
+                    <!-- Fila combinada para separar mensajes pendientes -->
+                    <tr>
+                        <td colspan="4" style="text-align:center; font-weight:bold; background-color:#f0f0f0;">
+                            Mensajes pendientes de respuesta
+                        </td>
+                    </tr>
+
+                    <!-- Fila normal con datos ficticios -->
+                    <tr>
+                        <td>Juan Pérez</td>
+                        <td>juanp@example.com</td>
+                        <td>Consulta sobre horarios</td>
+                        <td>Pendiente</td>
+                    </tr>
+
+                    <!-- Otra fila normal -->
+                    <tr>
+                        <td>María López</td>
+                        <td>marial@example.com</td>
+                        <td>Quiero más información</td>
+                        <td>Pendiente</td>
+                    </tr>
+
+                    <!-- Fila combinada para separar mensajes respondidos -->
+                    <tr>
+                        <td colspan="4" style="text-align:center; font-weight:bold; background-color:#d0f0d0;">
+                            Mensajes respondidos
+                        </td>
+                    </tr>
+
+                    <!-- Ejemplo de uso de rowspan: Carlos tiene 2 mensajes -->
+                    <tr>
+                        <!-- Esta celda ocupa 2 filas gracias a rowspan -->
+                        <td rowspan="2">Carlos Gómez</td>
+                        <td>carlosg@example.com</td>
+                        <td>Gracias por la ayuda</td>
+                        <td>Respondido</td>
+                    </tr>
+
+                    <tr>
+                        <td>carlosg@example.com</td>
+                        <td>¿Pueden enviarme el documento?</td>
+                        <td>Respondido</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <!-- Pie de página -->
+    <!-- Pie de página -->
+    <footer class="site-footer">
+        <a href="./reseñas.html">Reseñas</a>
+        <p>Derechos reservados</p>
+        <div class="redes">
+            <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </footer>
+    </body>
+</html>

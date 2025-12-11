@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café de Especialidad - Granos de Café</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/productos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html">Café de Especialidad</a></h1>
+        <nav>
+            <a href="login.html">Login</a>
+            <a href="registro.html">Registro</a>
+            <a href="cafeteras.html">Cafeteras</a>
+            <a href="granos.html">Granos</a>
+            <a href="capsulas.html">capsulas</a>
+            <a href="molido.html">Café Molido</a>
+            <a href="carrito.html" >carrito</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Café en Cápsula</h2>
+        <div class="productos-container">
+            <div class="producto" data-id="capsula1">
+                <img src="img/capsula1.jpg" alt="Cápsula Intenso">
+                <h3 class="nombre-producto">Cápsula Intenso</h3>
+                <p class="precio">$8.000</p>
+                <p class="descripcion">Paquete con 10 cápsulas - Sabor intenso y robusto</p>
+                <button class="btn-agregar-carrito">Agregar al carrito</button>
+            </div>
+
+            <div class="producto" data-id="capsula2">
+                <img src="img/capsula2.jpg" alt="Cápsula Suave">
+                <h3 class="nombre-producto">Cápsula Suave</h3>
+                <p class="precio">$7.000</p>
+                <p class="descripcion">Paquete con 10 cápsulas - Sabor suave y aromático</p>
+                <button class="btn-agregar-carrito">Agregar al carrito</button>
+            </div>
+
+            <div class="producto" data-id="capsula3">
+                <img src="img/capsula3.jpg" alt="Cápsula Descafeinado">
+                <h3 class="nombre-producto">Cápsula Descafeinado</h3>
+                <p class="precio">$9.000</p>
+                <p class="descripcion">Paquete con 10 cápsulas - 100% descafeinado</p>
+                <button class="btn-agregar-carrito">Agregar al carrito</button>
+            </div>
+
+            <div class="producto" data-id="capsula4">
+                <img src="img/capsula4.jpg" alt="Cápsula Arábico">
+                <h3 class="nombre-producto">Cápsula Arábico</h3>
+                <p class="precio">$12.000</p>
+                <p class="descripcion">Paquete con 10 cápsulas - Grano arábica puro</p>
+                <button class="btn-agregar-carrito">Agregar al carrito</button>
+            </div>
+
+            <div class="producto" data-id="capsula5">
+                <img src="img/capsula5.jpg" alt="Cápsula Colombiano">
+                <h3 class="nombre-producto">Cápsula Colombiano</h3>
+                <p class="precio">$16.000</p>
+                <p class="descripcion">Paquete con 10 cápsulas - Origen Colombia</p>
+                <button class="btn-agregar-carrito">Agregar al carrito</button>
+            </div>
+
+            <div class="producto" data-id="capsula6">
+                <img src="img/capsula6.jpg" alt="Cápsula Italiano">
+                <h3 class="nombre-producto">Cápsula Italiano</h3>
+                <p class="precio">$21.000</p>
+                <p class="descripcion">Paquete con 10 cápsulas - Mezcla italiana premium</p>
+                <button class="btn-agregar-carrito">Agregar al carrito</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <a href="./reseñas.html">Reseñas</a>
+                <h3>Contacto</h3>
+                <p>Email: info@cafeespecial.com</p>
+                <p>Tel: +54 9 11 1234-5678</p>
+            </div>
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <div class="social-links">
+                    <a href="#" class="social-icon">FB</a>
+                    <a href="#" class="social-icon">IG</a>
+                    <a href="#" class="social-icon">TW</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Café de Especialidad - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <a href="#" class="go-top">↑</a>
+
+    <!-- Script del carrito -->
+    <script src="js/carrito.js"></script>
+    <script>
+        // Inicializar el carrito cuando el DOM esté listo
+        document.addEventListener('DOMContentLoaded', () => {
+            window.carrito = new Carrito();
+        });
+    </script>
+    <script src="js/main.js"></script>
+</body>
+</html>
